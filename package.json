@@ -1,0 +1,17 @@
+{
+  "name": "meadowlane-video-check",
+  "version": "1.0.0",
+  "description": "Check script and setup for the Cloudinary Video practice project",
+  "main": "check.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.11.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
